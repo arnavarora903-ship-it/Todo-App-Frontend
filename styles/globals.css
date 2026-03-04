@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Libre+Baskerville:wght@400;700&display=swap');
+
+:root {
+  --bg-ink: #15130f;
+  --bg-paper: #f4efe3;
+  --bg-panel: #efe7d8;
+  --bg-panel-strong: #e6dac3;
+  --accent: #7a5a32;
+  --accent-soft: #b59a73;
+  --text-main: #221c15;
+  --text-muted: #5b4e3f;
+  --danger: #6f2f28;
+  --border: rgba(47, 34, 19, 0.25);
+  --shadow-soft: 0 24px 48px rgba(18, 14, 9, 0.16);
+  --paper-overlay: rgba(255, 255, 255, 0.03);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#__next {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: 'Libre Baskerville', Georgia, serif;
+  color: var(--text-main);
+  background:
+    radial-gradient(circle at 10% 12%, rgba(168, 136, 80, 0.2), transparent 30%),
+    radial-gradient(circle at 88% 0%, rgba(122, 90, 50, 0.24), transparent 33%),
+    linear-gradient(145deg, #f0eadc 0%, #d9cab1 58%, #ccb899 100%);
+  line-height: 1.4;
+  transition: color 0.3s ease, background 0.35s ease;
+}
+
+html[data-theme='night'] {
+  --bg-ink: #0f1218;
+  --bg-paper: #1f2630;
+  --bg-panel: #232d3a;
+  --bg-panel-strong: #2c3745;
+  --accent: #d1b27a;
+  --accent-soft: #ad9060;
+  --text-main: #ece3d2;
+  --text-muted: #b2a792;
+  --danger: #e18f84;
+  --border: rgba(235, 219, 191, 0.22);
+  --shadow-soft: 0 24px 48px rgba(4, 8, 12, 0.45);
+  --paper-overlay: rgba(255, 255, 255, 0.015);
+}
+
+html[data-theme='night'] body {
+  background:
+    radial-gradient(circle at 12% 6%, rgba(77, 94, 126, 0.34), transparent 34%),
+    radial-gradient(circle at 86% 8%, rgba(146, 110, 59, 0.22), transparent 35%),
+    linear-gradient(150deg, #141a24 0%, #0f141d 52%, #1a242f 100%);
+}
+
+button,
+input {
+  font: inherit;
+}
